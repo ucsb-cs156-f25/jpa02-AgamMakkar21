@@ -22,9 +22,12 @@ public class DeveloperTest {
 
     @Test
     public void getName_returns_correct_name() {
-        // TODO: Replace Chris G. with your name as shown on
-        // <https://bit.ly/cs156-f25-teams>
         assertEquals("Agam M.", Developer.getName());
+    }
+
+    @Test
+    public void getGithub_returns_correct_github() {
+        assertEquals("AgamMakkar21", Developer.getGithubId());
     }
 
     // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and

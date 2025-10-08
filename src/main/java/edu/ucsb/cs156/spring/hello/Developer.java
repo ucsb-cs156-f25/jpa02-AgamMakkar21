@@ -16,7 +16,6 @@ public class Developer {
      */
 
     public static String getName() {
-
         return "Agam M.";
     }
 
@@ -26,8 +25,7 @@ public class Developer {
      */
 
     public static String getGithubId() {
-        // TODO: Change this to your github id
-        return "cgaucho";
+        return "AgamMakkar21";
     }
 
     /**
