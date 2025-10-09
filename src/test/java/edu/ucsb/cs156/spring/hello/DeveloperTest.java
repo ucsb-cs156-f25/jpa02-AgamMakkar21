@@ -39,12 +39,12 @@ public class DeveloperTest {
      @Test
     public void getTeam_returns_team_with_correct_members() {
         Team  t = Developer.getTeam();
-        assertTrue(t.getMembers().contains("Felipe"),"Team should contain Felipe");
-        assertTrue(t.getMembers().contains("Gavin C."),"Team should contain Gavin C.");
-        assertTrue(t.getMembers().contains("Agam M."),"Team should contain Agam M.");
-        assertTrue(t.getMembers().contains("Jeffery K."),"Team should contain Jeffery K.");
-        assertTrue(t.getMembers().contains("Manny L."),"Team should contain Manny L.");
-        assertTrue(t.getMembers().contains("Matt B."),"Team should contain Matt B.");
+        assertTrue(t.getMembers().contains("GAVIN"),"Team should contain GAVIN");
+        assertTrue(t.getMembers().contains("AGAM"),"Team should contain AGAM");
+        assertTrue(t.getMembers().contains("MANNY ABRAHAM"),"Team should contain MANNY ABRAHAM");
+        assertTrue(t.getMembers().contains("MATT"),"Team should contain MATT");
+        assertTrue(t.getMembers().contains("FELIPE"),"Team should contain FELIPE");
+        assertTrue(t.getMembers().contains("JEFFREY SUCHUL"),"Team should contain JEFFREY SUCHUL");
     }
     // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and
     // 100% mutation coverage (all mutants timed out or killed)
