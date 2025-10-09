@@ -1,4 +1,4 @@
-##jpa02-AgamMakkar21
+## jpa02-AgamMakkar21
 
 Repo: [https://ucsb-cs156-f25/STARTER-jpa02](https://github.com/ucsb-cs156-f25/jpa02-AgamMakkar21)
 
