@@ -1,9 +1,9 @@
-## jpa02-AgamMakkar21
+# jpa02-AgamMakkar21
 
 Repo: [https://ucsb-cs156-f25/AgamMakkar21-jpa02](https://github.com/ucsb-cs156-f25/jpa02-AgamMakkar21)
 
 
-Deployed at: [https://jpa02-agammakkar21.dokku-02.cs.ucsb.edu/
+Deployed at: [https://jpa02-agammakkar21.dokku-02.cs.ucsb.edu
 ](https://jpa02-agammakkar21.dokku-02.cs.ucsb.edu/)
 
 # About this repo
